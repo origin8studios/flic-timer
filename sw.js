@@ -1,5 +1,5 @@
 /* Flic Timer — offline cache so the timer works in a darkroom with no signal. */
-const CACHE = "flic-timer-v47";
+const CACHE = "flic-timer-v48";
 const ASSETS = [
   "./",
   "./index.html",

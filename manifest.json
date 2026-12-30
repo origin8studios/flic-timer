@@ -1,7 +1,7 @@
 {
   "name": "Flic Timer — Film Development",
   "short_name": "Flic Timer",
-  "description": "Film development timer for film and paper, with agitation cues, Blazinal and Flic Film C-41 charts.",
+  "description": "Darkroom timer for film and paper, with agitation cues, Blazinal and Flic Film C-41 charts.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
