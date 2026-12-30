@@ -1,0 +1,15 @@
+{
+  "name": "Flic Timer — Film Development",
+  "short_name": "Flic Timer",
+  "description": "Film development timer for film and paper, with agitation cues, Blazinal and Flic Film C-41 charts.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#110e0b",
+  "theme_color": "#110e0b",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
